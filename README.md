@@ -116,3 +116,16 @@ ____
 ### 交流群
 欢迎大家加入我们的技术交流群！🤖
 QQ群：1041684044
+
+____
+### 工程协作与 AI Agent
+
+本项目已接入与 `SBF320_Dust_Monitor` 同源的 AI 工程治理骨架，用于长期维护上下文、任务、Artifact、架构决策和自动检查。
+
+- AI 入口与硬性规则：[`AGENTS.md`](AGENTS.md)
+- 当前状态与交接：[`.ai/status.md`](.ai/status.md)、[`.ai/handoff.md`](.ai/handoff.md)
+- 项目背景与架构：[`docs/project-context.md`](docs/project-context.md)、[`docs/architecture.md`](docs/architecture.md)
+- 工程初始化记录：[`docs/PROJECT_INITIALIZATION.md`](docs/PROJECT_INITIALIZATION.md)
+- 现有固件工程：[`2. Software/robot/`](2.%20Software/robot/)
+
+固件源代码遵循 Human-Implemented Firmware Rule：Codex 只承担分析、架构、Review、Debug 辅助和开发导航，不直接编写或修改固件源码。

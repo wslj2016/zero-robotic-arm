@@ -1,0 +1,12 @@
+# 项目唯一元数据源（scripts 与 CI 自动读取）
+# language_profile 取值: c-cpp-embedded | csharp-tool | labview-ate | python-automation
+name: zero-robotic-arm
+language_profile: c-cpp-embedded
+version: 0.1.0
+toolchain: STM32CubeIDE + GNU Arm Embedded
+targets: STM32 firmware, Simulink simulation, MuJoCo deep reinforcement learning
+hardware: STM32F407VET6, ZDT stepper motors, CAN, FreeRTOS
+firmware_path: 2. Software/robot
+model_path: 1. Model
+simulation_path: 3. Simulink
+reinforcement_learning_path: 5. Deep_LR
