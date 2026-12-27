@@ -2,11 +2,11 @@
 
 - 项目：`zero-robotic-arm`（元数据以 `config/project.yaml` 为准）
 - language profile：`c-cpp-embedded`
-- 当前任务：无
+- 当前任务：TSK-0002 AI 规则与 agent 同步（已完成）
 
 ## 当前里程碑
 
-Phase 0 工程治理初始化已完成并准备同步到 Git。Agent 入口、上下文、任务生命周期、Artifact Registry、Review/Quality Gate、编码检查、Spec、ADR 和检查脚本已建立；现有机械臂源码保持原位置，未修改。
+Phase 0 工程治理初始化已完成。本地以 `zero-robotic-arm_github` 为唯一管理路径，`zero-robotic-arm` 仅作参考；Agent 入口、上下文、任务生命周期、Artifact Registry、Review/Quality Gate、编码检查、Spec、ADR 和检查脚本已建立；现有机械臂源码保持原位置，未修改。
 
 ## 已完成
 
@@ -17,10 +17,11 @@ Phase 0 工程治理初始化已完成并准备同步到 Git。Agent 入口、�
 - 治理检查实际结果：6 PASS / 0 FAIL。
 - 治理文本编码检查实际结果：67 PASS / 0 FAIL。
 - 已撤销 CubeIDE 构建尝试产生的工程元数据改动，未修改固件源码。
+- 已从参考目录同步 3 个语言 profile（`csharp-tool`、`labview-ate`、`python-automation`）与 `software-project-estimation` skill（含 agent 定义）。
 
 ## 进行中任务
 
-无。TSK-0001 已完成并等待 Git 同步结果确认。
+无。
 
 ## 阻塞与待确认
 
@@ -30,6 +31,7 @@ Phase 0 工程治理初始化已完成并准备同步到 Git。Agent 入口、�
 
 ## 下一步
 
-1. 在独立任务中完成一次无烧录的完整固件构建验证。
-2. 建立主机侧单元测试入口，再逐步补充 HIL。
-3. 将下一个具体机械臂改进转为 Approved Spec。
+1. 后续只管理 `zero-robotic-arm_github` 这一个本地路径。
+2. 在独立任务中完成一次无烧录的完整固件构建验证。
+3. 建立主机侧单元测试入口，再逐步补充 HIL。
+4. 将下一个具体机械臂改进转为 Approved Spec。

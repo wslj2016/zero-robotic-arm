@@ -11,12 +11,12 @@
 # Git Status
 
 - Branch: develop
-- Commit: d79ce72
-- Last Update: 2026-12-12 09:47:49
+- Commit: 03994b7
+- Last Update: 2026-12-27 11:04:43
 
 # Current Milestone
 
-Phase 0 工程治理初始化已完成并准备同步到 Git。Agent 入口、上下文、任务生命周期、Artifact Registry、Review/Quality Gate、编码检查、Spec、ADR 和检查脚本已建立；现有机械臂源码保持原位置，未修改。
+Phase 0 工程治理初始化已完成。本地以 `zero-robotic-arm_github` 为唯一管理路径，`zero-robotic-arm` 仅作参考；Agent 入口、上下文、任务生命周期、Artifact Registry、Review/Quality Gate、编码检查、Spec、ADR 和检查脚本已建立；现有机械臂源码保持原位置，未修改。
 
 # Completed Tasks
 
@@ -24,7 +24,7 @@ Phase 0 工程治理初始化已完成并准备同步到 Git。Agent 入口、�
 
 # Current Tasks
 
-无。TSK-0001 已完成并等待 Git 同步结果确认。
+无。
 
 # Blocked Issues
 
@@ -32,7 +32,7 @@ Phase 0 工程治理初始化已完成并准备同步到 Git。Agent 入口、�
 
 # Recent Changes
 
-| 2026-12-12 | Codex | TSK-0001 工程治理初始化 | AGENTS、.ai、config、docs、spec、artifacts、scripts、tools、tests | ADR-0001、ADR-0002、Spec-0001 | 已完成管理骨架；治理 6 PASS，治理文本编码 67 PASS；固件源码未修改 |
+| 2026-12-12 | Codex | TSK-0001 工程治理初始化 | AGENTS、.ai、config、docs、spec、artifacts、scripts、tools、tests | ADR-0001、ADR-0002、Spec-0001 | 已完成管理骨架；治理 6 PASS，治理文本编码 67 PASS；固件源码未修改 | || | 2026-12-27 | Codex | TSK-0002 AI 规则与 agent 同步 | .ai/profiles、.ai/skills | - | 补齐 3 个语言 profile 与估算 skill（含 agent 定义）；health-check 0 FAIL，governance 6 PASS |
 
 # Important Decisions
 
@@ -40,11 +40,11 @@ Phase 0 工程治理初始化已完成并准备同步到 Git。Agent 入口、�
 
 # Files Changed Recently
 
- M BOM.xlsx;  M README.en.md;  M README.md; ?? .ai/; ?? .editorconfig; ?? .gitattributes; ?? .github/; ?? .gitignore; ?? .vscode/; ?? AGENTS.md
+ M .ai/handoff.md;  M .ai/status.md;  M .ai/task-log.md; ?? .ai/profiles/csharp-tool.md; ?? .ai/profiles/labview-ate.md; ?? .ai/profiles/python-automation.md; ?? .ai/skills/; ?? .ai/tasks/TSK-0002.md
 
 # Next Actions
 
-1. 在独立任务中完成一次无烧录的完整固件构建验证。; 2. 建立主机侧单元测试入口，再逐步补充 HIL。; 3. 将下一个具体机械臂改进转为 Approved Spec。
+1. 后续只管理 `zero-robotic-arm_github` 这一个本地路径。; 2. 在独立任务中完成一次无烧录的完整固件构建验证。; 3. 建立主机侧单元测试入口，再逐步补充 HIL。; 4. 将下一个具体机械臂改进转为 Approved Spec。
 
 # AI Instructions
 
